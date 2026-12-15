@@ -1,0 +1,11 @@
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@153810ns:(report note): frame 1: reason_none as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@307810ns:(report note): frame 2: reason_bad_fcs as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@349810ns:(report note): frame 3: reason_too_short as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@415810ns:(report note): frame 4: reason_too_short as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@2537810ns:(report note): frame 5: reason_too_long as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@4651810ns:(report note): frame 6: reason_none as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@4789230ns:(report note): frame 7: reason_damaged as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@4959810ns:(report note): frame 8: reason_bad_fcs as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:220:7:@5113810ns:(report note): frame 9: reason_none as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_frame_check.vhd:297:5:@5114810ns:(report note): PASS: tb_frame_check, 9 frames: 3 accepted, 6 discarded for the right reason, counters correct
+simulation finished @5114810ns

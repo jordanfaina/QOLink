@@ -1,0 +1,4 @@
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_link.vhd:217:9:@3151891780ps:(report note): endpoint B discarded A's frame 7 (bit flipped on the wire): bad FCS, as expected
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_link.vhd:316:5:@11849882894ps:(report note): Link: A->B 23 frames delivered, 1 corrupted and discarded; B->A 24 frames delivered; finished at 11849882894000 fs
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_link.vhd:318:5:@11849882894ps:(report note): PASS: tb_link, two endpoints on independent clocks, full duplex, error injection, TX Delay and overflow checked
+simulation finished @11849882894ps

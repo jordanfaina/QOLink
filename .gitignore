@@ -1,0 +1,6 @@
+sim/build/*
+!sim/build/*.log
+*.wlf
+transcript
+*.ghw
+*.vcd

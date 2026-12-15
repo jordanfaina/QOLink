@@ -1,0 +1,3 @@
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_crc32.vhd:23:5:@0ms:(report note): CRC-32("123456789") = 0xCBF43926
+/mnt/c/Users/clone/Desktop/QOLink/qolink/sim/tb_crc32.vhd:27:5:@0ms:(report note): PASS: tb_crc32
+simulation finished @0ms
